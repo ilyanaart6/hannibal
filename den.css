@@ -27,39 +27,55 @@ body {
 
 /* Shared Styling for All Boxes */
 .big-hover, .small-hover {
-    background: #a3b1ad;
-    color: #111111;
-    border-radius: 6px;
-    padding: 12px 16px;
+    position: relative;
+    z-index: 1;
+    color: #ffffff;               /* Solid text color */
+    border-radius: 20px;          /* Rounded corners */
+    padding: 14px 20px;
     box-sizing: border-box;
     overflow: hidden;
     transition: height 0.5s ease;
 }
 
+/* Transparent Background Image Layer */
+.big-hover::before, .small-hover::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    
+    /* Replace YOUR_DIRECT_IMAGE_URL_HERE with your direct image link */
+    background-image: url('https://i.postimg.cc/NFBPPmGs/c8fbdb4cf7a91113270353ec866d7264.jpg');
+    background-size: cover;
+    background-position: center;
+    
+    opacity: 0.5;                 /* Adjust transparency (0.1 = faint, 1.0 = solid) */
+    z-index: -1;
+}
+
 /* Top Wide Box */
 .big-hover {
     width: 100%;
-    height: 85px; /* Increased so 1-2 lines of text peek out */
+    height: 85px;                 /* Collapsed height showing preview text */
     text-align: center;
 }
 
 .big-hover:hover {
-    height: 230px;
+    height: 230px;                /* Expanded height */
     overflow-y: auto;
 }
 
 /* Bottom Two Side-by-Side Boxes */
 .small-hover {
     width: calc(50% - 6px);
-    height: 75px; /* Increased so 1-2 lines of text peek out */
+    height: 75px;                 /* Collapsed height showing preview text */
 }
 
 .small-hover:hover {
-    height: 190px;
+    height: 190px;                /* Expanded height */
     overflow-y: auto;
 }
 
-/* Header Alignment Classes */
+/* Header Alignment */
 .big-hover h3 {
     margin: 0 0 8px 0;
     text-align: center;
@@ -82,29 +98,7 @@ body {
     margin: 0;
     line-height: 1.4;
 }
-
-
-
-/* Shared Styling for All Boxes */
-.big-hover, .small-hover {
-    /* Replace YOUR_DIRECT_IMAGE_URL_HERE with your image link */
-    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('https://i.postimg.cc/NFBPPmGs/c8fbdb4cf7a91113270353ec866d7264.jpg');
-    background-size: cover;       /* Stretches image cleanly to fill the box */
-    background-position: center;  /* Centers the image */
-    
-    color: #ffffff;               /* White text so it stands out over images */
-    border-radius: 20px;          /* Increase or decrease (e.g. 15px - 30px) for roundness */
-    padding: 14px 20px;
-    box-sizing: border-box;
-    overflow: hidden;
-    transition: height 0.5s ease;
-    opacity: 0,5;
-    z-index:-1;
-
-
-
    
-
 }
 
 
