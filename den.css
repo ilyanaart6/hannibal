@@ -51,7 +51,7 @@ body {
 
 /* Top Big Box Image */
 .big-hover::before {
-    background-image: url('https://i.postimg.cc/DzjB2Hcb/073b0642e0e9803da0edfb5a55a7c8fa.jpg');
+    background: #935E35;
 }
 
 /* Bottom Two Small Boxes Image (Both share this one) */
@@ -102,26 +102,7 @@ body {
     margin: 0;
     line-height: 1.4;
 }
-  /* Bottom Two Side-by-Side Boxes (Outer frame & image stay locked) */
-.small-hover {
-    width: 48.5%;
-    height: 130px;                /* Fixed height */
-    overflow: hidden !important;  /* Never scrolls the image */
-    padding: 0;                   /* Padding moves to .box-content below */
-}
 
-/* Inner Text Wrapper (Only this part scrolls on hover) */
-.box-content {
-    width: 100%;
-    height: 100%;
-    padding: 14px 20px;
-    box-sizing: border-box;
-    overflow: hidden;             /* Hides scrollbar until hovered */
-}
-
-.small-hover:hover .box-content {
-    overflow-y: auto;             /* Scrolls ONLY the text on hover */
-} 
 }
 
 
