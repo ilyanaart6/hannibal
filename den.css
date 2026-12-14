@@ -80,7 +80,7 @@ body {
 
 .small-hover:hover {
     height: 190px;                /* Expanded height */
-    overflow-y: auto;
+    overflow-y: hidden;
 }
 
 /* Header Alignment */
@@ -106,7 +106,26 @@ body {
     margin: 0;
     line-height: 1.4;
 }
-   
+  /* Bottom Two Side-by-Side Boxes (Outer frame & image stay locked) */
+.small-hover {
+    width: 48.5%;
+    height: 130px;                /* Fixed height */
+    overflow: hidden !important;  /* Never scrolls the image */
+    padding: 0;                   /* Padding moves to .box-content below */
+}
+
+/* Inner Text Wrapper (Only this part scrolls on hover) */
+.box-content {
+    width: 100%;
+    height: 100%;
+    padding: 14px 20px;
+    box-sizing: border-box;
+    overflow: hidden;             /* Hides scrollbar until hovered */
+}
+
+.small-hover:hover .box-content {
+    overflow-y: auto;             /* Scrolls ONLY the text on hover */
+} 
 }
 
 
