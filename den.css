@@ -38,29 +38,27 @@ body {
     text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
 }
 
-/* Transparent Background Image Layer */
-.big-hover::before{
+/* Shared Transparent Image Settings (No image URL here) */
+.big-hover::before, .small-hover::before {
     content: "";
     position: absolute;
     top: 0; left: 0; right: 0; bottom: 0;
-   
-    
-    /* Replace YOUR_DIRECT_IMAGE_URL_HERE with your direct image link */
-    background-image: url('https://i.postimg.cc/vmdnFz9c/joshua-j-cotten-7bf-QMy-GBQZg-unsplash.jpg');
     background-size: cover;
     background-position: center;
-    
-    opacity: 0.5;                 /* Adjust transparency (0.1 = faint, 1.0 = solid) */
+    opacity: 0.5;                 /* Transparency for all boxes */
     z-index: -1;
 }
-    .small-hover::before {
-    content: "";
-    position: absolute;
-    top: 0; left: 0; right: 0; bottom: 0;
-    background-image: url('https://i.postimg.cc/7hPcB0XX/453266adce1dbf86b5adf2c84e148830.jpg');
-    background-size: cover;
-    background-position: center;
-       }
+
+/* Top Big Box Image */
+.big-hover::before {
+    background-image: url('https://i.postimg.cc/DzjB2Hcb/073b0642e0e9803da0edfb5a55a7c8fa.jpg');
+}
+
+/* Bottom Two Small Boxes Image (Both share this one) */
+.small-hover::before {
+    background-image: url('https://i.postimg.cc/sfB02jqD/453266adce1dbf86b5adf2c84e148830.jpg');
+}
+    
 
 /* Top Wide Box */
 .big-hover {
