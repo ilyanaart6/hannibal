@@ -80,7 +80,7 @@ body {
 
 .small-hover:hover {
     height: 190px;                /* Expanded height */
-    overflow-y: hidden;
+    overflow-y: auto;
 }
 
 /* Header Alignment */
