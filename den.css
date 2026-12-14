@@ -34,12 +34,12 @@ body {
     padding: 14px 20px;
     box-sizing: border-box;
     overflow: hidden;             /* Hides extra text before hover */
-    border: solid 2px #ffffff;    /* Keeps your white border */
+    border: solid 2px #ffffff !important;    /* Keeps your white border */
     text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
 }
 
 /* Transparent Background Image Layer */
-.big-hover::before, .small-hover::before {
+.big-hover::before{
     content: "";
     position: absolute;
     top: 0; left: 0; right: 0; bottom: 0;
@@ -53,6 +53,14 @@ body {
     opacity: 0.5;                 /* Adjust transparency (0.1 = faint, 1.0 = solid) */
     z-index: -1;
 }
+    .small-hover::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: url('https://i.postimg.cc/7hPcB0XX/453266adce1dbf86b5adf2c84e148830.jpg');
+    background-size: cover;
+    background-position: center;
+       }
 
 /* Top Wide Box */
 .big-hover {
