@@ -10,7 +10,50 @@ body {
     background-color: #CB9557 !important;
    font-family: 'Special Elite', monospace !important;
    color: #4F3B2B;
+
+
+/* Top Wide Box */
+.big-hover {
+    width: 100%;
+    height: 55px; /* Collapsed height */
+    background-image: url('https://i.postimg.cc/NFBPPmGs/c8fbdb4cf7a91113270353ec866d7264.jpg');
 }
+
+.big-hover:hover {
+    height: 220px; /* Expanded height */
+    overflow-y: auto;
+    text-align: center; /* Optional: aligns body text left when opened */
+}
+
+/* Bottom Two Side-by-Side Boxes */
+.small-hover {
+    width: calc(50% - 6px); /* Splits width evenly minus half the gap */
+    height: 45px;           /* Collapsed height */
+    background-image: url('https://i.postimg.cc/NFBPPmGs/c8fbdb4cf7a91113270353ec866d7264.jpg');
+}
+
+.small-hover:hover {
+    height: 180px;          /* Expanded height */
+    overflow-y: auto;
+    text-align: left;
+    background-image: url('https://i.postimg.cc/NFBPPmGs/c8fbdb4cf7a91113270353ec866d7264.jpg');
+}
+
+/* Header Styling so titles stay centered while collapsed */
+.big-hover h3, .small-hover h4 {
+    margin: 0 0 12px 0;
+    text-align: center;
+}
+
+
+
+
+
+
+}
+
+
+
 
 /* ==========================================================================
    2. HLAVNÝ KONTRASTNÝ KONTAJNER (Základ úspechu)
@@ -204,34 +247,4 @@ h1, .page-header {
     text-align: center;
 }
 
-/* Top Wide Box */
-.big-hover {
-    width: 100%;
-    height: 55px; /* Collapsed height */
-}
-
-.big-hover:hover {
-    height: 220px; /* Expanded height */
-    overflow-y: auto;
-    text-align: center; /* Optional: aligns body text left when opened */
-}
-
-/* Bottom Two Side-by-Side Boxes */
-.small-hover {
-    width: calc(50% - 6px); /* Splits width evenly minus half the gap */
-    height: 45px;           /* Collapsed height */
-    background:"https://i.postimg.cc/NFBPPmGs/c8fbdb4cf7a91113270353ec866d7264.jpg"
-}
-
-.small-hover:hover {
-    height: 180px;          /* Expanded height */
-    overflow-y: auto;
-    text-align: left;
-}
-
-/* Header Styling so titles stay centered while collapsed */
-.big-hover h3, .small-hover h4 {
-    margin: 0 0 12px 0;
-    text-align: center;
-}
 
