@@ -33,9 +33,9 @@ body {
     border-radius: 20px;          /* Rounded corners */
     padding: 14px 20px;
     box-sizing: border-box;
-    overflow: hidden;
-    transition: height 0.5s ease;
-    border: solid 2px #fffff;
+    overflow: hidden;             /* Hides extra text before hover */
+    border: solid 2px #ffffff;    /* Keeps your white border */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
 }
 
 /* Transparent Background Image Layer */
