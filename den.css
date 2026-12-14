@@ -97,10 +97,6 @@ body {
     text-align: left;
 }
 
-.align-right {
-    text-align: right;
-}
-
 /* Body Text Spacing */
 .big-hover p, .small-hover p {
     margin: 0;
